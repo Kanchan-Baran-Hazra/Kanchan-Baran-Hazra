@@ -15,6 +15,15 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+- 🔭 I’m currently working on **AI/ML projects, Agentic AI applications, RAG systems, and backend development with FastAPI.**
+- 🌱 I’m currently learning **PyTorch, Transformers from scratch, LLMs, Distributed Systems, and Cloud Technologies.**
+- 👯 I’m looking to collaborate on **Open Source projects, AI/ML applications, GenAI, and backend engineering projects.**
+- 🤔 I’m looking for help with **Building scalable AI systems, improving system design skills, and exploring advanced deep learning concepts.**
+- 💬 Ask me about **Python, Machine Learning, Deep Learning, PyTorch, FastAPI, RAG, LangChain, LangGraph, MCP, and Backend Development.**
+- 📫 How to reach me: **[kanchanbhazra7063@gmail.com] | [www.linkedin.com/in/kanchan-baran-hazra-20037a326]**
+- 😄 Pronouns: **He/Him**
+- ⚡ Fun fact: **I love understanding how things work under the hood, whether it's a Transformer architecture, an AI agent, or a distributed system. I believe in learning by building!**
+
 
 
 
@@ -33,7 +42,7 @@ Here are some ideas to get you started:
 ![](https://github-profile-trophy.vercel.app/?username=Kanchan-Baran-Hazra&theme=gruvbox&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Kanchan-Baran-Hazra&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
